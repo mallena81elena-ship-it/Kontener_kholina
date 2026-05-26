@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-config
+  namespace: notes
+data:
+  POSTGRES_DB: notes
+  POSTGRES_USER: notes

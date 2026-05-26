@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs / local
+*.log
+.env
+.env.*
+!.env.example
+
+# k8s / docker local
+kubeconfig
+*.kubeconfig
